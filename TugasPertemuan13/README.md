@@ -309,3 +309,10 @@ Proyek ini juga dilengkapi file `database/database.sqlite` yang sudah ter-migras
 ## 8. Kesimpulan
 
 Aplikasi **PustakaDesa** berbasis **Laravel 10** berhasil mendigitalisasi proses peminjaman buku manual di Perpustakaan Desa secara menyeluruh. Seluruh mekanisme yang diminta — pengelolaan data buku, pengelolaan data anggota beserta pelacakan penyimpanan kartu anggota, pencatatan transaksi peminjaman dan perpanjangan, pencatatan pengembalian buku dengan perhitungan denda keterlambatan otomatis, hingga modul laporan siap cetak dan ekspor CSV — telah diimplementasikan dengan rapi sesuai arsitektur MVC Laravel dan terverifikasi melalui pengujian fungsional.
+
+
+
+### Link Drive Projek
+```
+https://drive.google.com/drive/folders/1SGifFRztndk0M4-tQYJfA9rHqIiqc7ep?usp=sharing
+```
